@@ -6,7 +6,7 @@ Este perfil es mi portfolio público profesional.
  
 ## 🛠️ Stack / herramientas
  
-`Burp Suite` · `Nmap` · `Metasploit` · `sqlmap` · `Hydra` · `BloodHound` · `Sysmon` · `Volatility` · `Ghidra` · `YARA` · `VirusTotal` · `OSINT Framework` · `SonarQube` · `Syft` · `CycloneDX`
+`Burp Suite` · `Nmap` · `Metasploit` · `sqlmap` · `Hydra` · `Sysmon` · `Volatility` · `Ghidra` · `YARA` · `VirusTotal` · `OSINT Framework` · `SonarQube` · `Syft`
  
 ## 📌 Proyectos destacados
  
