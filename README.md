@@ -12,7 +12,6 @@ Este perfil es mi portfolio público profesional.
  
 - 🟥 **[pentest-htb-metasploitable3](https://github.com/Jonkar234/pentest-htb-metasploitable3)** — Pentest estilo HTB sobre Metasploitable 3: cadena de explotación completa, post-explotación, reporte ejecutivo + técnico.
 - 🟧 **[malware-analysis-emotet](https://github.com/Jonkar234/malware-analysis-emotet)** — Análisis estático y dinámico de Emotet: IOCs, reglas YARA, checklist de detección.
-- 🟨 **[osint-portfolio](https://github.com/Jonkar234/osint-portfolio)** — Investigación OSINT corporativa (anonimizado): perímetro, personas, tecnologías, credenciales.
  
 ## 📫 Contacto
  
