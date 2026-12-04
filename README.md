@@ -20,6 +20,6 @@ Este perfil es mi portfolio público profesional.
  
 ## ⚠️ Aviso
  
-Los proyectos OSINT y de análisis de malware se publican exclusivamente con fines educativos.
-Los targets analizados cuentan con autorización escrita o son de dominio público.
+El proyecto de análisis de malware se publica exclusivamente con fines educativos.
+El malware analizados es de dominio público.
 Abstente de reproducir las técnicas fuera de entornos controlados y con consentimiento.
